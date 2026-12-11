@@ -2,7 +2,7 @@
 
 Frozen after the first green run; do not weaken or delete assertions.
 MOC notes live in ``05 Literature/MOCs/`` and carry ``kind: topic-moc``
-frontmatter plus an empty four-column table.
+frontmatter plus an empty five-column table.
 
 No network, no real vault: synthetic notes in temporary directories.
 """
@@ -29,8 +29,8 @@ class MocCreateCoreTests(unittest.TestCase):
         "kind: topic-moc\n"
         "title: 拟时序分析\n"
         "---\n\n"
-        "| Title | Figure解读 | 总结 | 卡片 |\n"
-        "| ----- | -------- | --- | --- |\n"
+        "| Title | Figure解读 | 总结 | 卡片 | PDF |\n"
+        "| ----- | -------- | --- | --- | --- |\n"
     )
 
     def test_create_moc_happy_path(self):

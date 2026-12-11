@@ -1,8 +1,8 @@
 """Topic MOC note creation.
 
 Topic MOC notes live in ``05 Literature/MOCs/`` and carry ``kind:
-topic-moc`` frontmatter plus a four-column table (Title, Figure解读,
-总结, 卡片).  Each note is a standalone theme overview — independent
+topic-moc`` frontmatter plus a five-column table (Title, Figure解读,
+总结, 卡片, PDF).  Each note is a standalone theme overview — independent
 from the Literature Library scan rules — and is created exclusively
 through the CLI (``moc create``).
 
@@ -87,8 +87,8 @@ _EMPTY_TABLE_TEMPLATE = (
     "kind: topic-moc\n"
     "title: {title}\n"
     "---\n\n"
-    "| Title | Figure解读 | 总结 | 卡片 |\n"
-    "| ----- | -------- | --- | --- |\n"
+    "| Title | Figure解读 | 总结 | 卡片 | PDF |\n"
+    "| ----- | -------- | --- | --- | --- |\n"
 )
 
 

@@ -475,7 +475,7 @@ def build_parser(json_mode: bool) -> _JsonAwareArgumentParser:
 
     moc_create_parser = moc_subparsers.add_parser(
         "create",
-        help="create a Topic MOC note (kind: topic-moc, empty four-column table)",
+        help="create a Topic MOC note (kind: topic-moc, empty five-column table)",
         json_mode=json_mode,
     )
     moc_create_parser.add_argument("--vault", required=True, help="vault root directory")
